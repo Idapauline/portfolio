@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ida Pauline — AI & Data Science</title>
+  <style>
+    /* Global dark theme */
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: #0a0a0f;
+      color: #f5f5f5;
+      background-image: 
+        radial-gradient(rgba(255,255,255,0.05) 1px, transparent 1px),
+        radial-gradient(rgba(255,255,255,0.05) 1px, transparent 1px);
+      background-size: 40px 40px;
+      background-position: 0 0, 20px 20px;
+    }
+
+    .wrap { max-width: 1080px; margin: auto; padding: 24px; }
+
+    header {
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(12px);
+      background: rgba(0, 0, 0, 0.8);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      z-index: 10;
+    }
+
+    .nav { display: flex; align-items: center; gap: 16px; padding: 14px 24px; }
+    .brand { font-weight: 800; font-size: 20px; color: #6ea8fe; }
+
+    /* Navigation buttons */
+    .nav a {
+      color: #cbd5f7;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 999px;
+      transition: all 0.3s ease;
+    }
+    .nav a:hover {
+      color: #fff;
+      background: rgba(110,168,254,0.15);
+      box-shadow: 0 0 12px rgba(110,168,254,0.4);
+    }
+
+    /* Glass-like dark cards */
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 20px;
+      padding: 24px;
+      margin-bottom: 24px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+      backdrop-filter: blur(12px);
+    }
+
+    .hi { font-size: 32px; margin: 0 0 10px; color: #fff; }
+    .lead { color: #aaa; margin: 0 0 18px; line-height: 1.6; }
+
+    h2 { margin: 6px 0 14px; font-size: 26px; color: #6ea8fe; }
+    ul.clean { list-style: none; padding: 0; margin: 0; }
+    .pill {
+      display:inline-block;
+      padding:6px 12px;
+      border-radius: 999px;
+      background: rgba(110,168,254,0.2);
+      color: #fff;
+      font-weight:600;
+      margin-right: 6px;
+      margin-top: 6px;
+    }
+
+    /* Contact buttons */
+    .contact-links a {
+      display: inline-block;
+      margin: 6px 8px 0 0;
+      padding: 10px 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      color: #fff;
+      background: linear-gradient(135deg, #2563eb, #7c3aed);
+      transition: transform 0.2s ease, box-shadow 0.3s ease;
+    }
+    .contact-links a:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(37,99,235,0.5);
+    }
+
+    footer { text-align:center; color: #777; padding: 40px 0 20px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="nav wrap">
+      <div class="brand">Ida Pauline <small>• AI & Data Science</small></div>
+      <div style="margin-left:auto; display:flex; gap:6px; flex-wrap:wrap;">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero card">
+      <h1 class="hi">Hi, I’m Ida Pauline</h1>
+      <p class="lead">Final-year <strong>B.Tech AI & Data Science</strong> student passionate about AI/ML, Data Analytics, and Computer Vision. Skilled in Python, Java, SQL, and actively preparing for IT placements.</p>
+    </section>
+
+    <section id="about" class="card">
+      <h2>About</h2>
+      <p>Final-year student at Francis Xavier Engineering College, Tirunelveli. Interested in solving real-world problems through <strong>Machine Learning, Deep Learning, and Computer Vision</strong>. Quick learner with strong teamwork and communication skills. Open to internships and entry-level developer roles.</p>
+      <div>
+        <span class="pill">Open to work</span>
+        <span class="pill">Remote / On-site</span>
+        <span class="pill">India</span>
+      </div>
+    </section>
+
+    <section id="skills" class="card">
+      <h2>Skills</h2>
+      <ul class="clean">
+        <li><strong>Languages:</strong> Python, C, Java, SQL</li>
+        <li><strong>AI/ML:</strong> Scikit-learn, Pandas, NumPy, Matplotlib, TensorFlow, Keras, OpenCV</li>
+        <li><strong>Tools:</strong> Power BI, Tableau, Excel, Android Studio, MySQL, Git/GitHub</li>
+        <li><strong>Soft Skills:</strong> Self-learning, Creative Thinking, Adaptability to Change</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="card">
+      <h2>Projects</h2>
+      <ul>
+        <li><strong>Emotion Detection using Deep Learning</strong> — CNN-based system to classify human emotions from facial expressions using FER-2013 dataset.</li>
+        <li><strong>Mechanical Assistance App</strong> — Android app to locate nearby mechanical shops, built with Python, Android Studio, and MySQL.</li>
+        <li><strong>Lane Detection using Computer Vision</strong> — Real-time lane detection for self-driving scenarios using OpenCV and Hough Transform.</li>
+        <li><strong>Depression Chatbot</strong> — AI chatbot to provide mental health support and track progress.</li>
+        <li><strong>Movie Recommendation System</strong> — Personalized recommendations using collaborative and content-based filtering.</li>
+      </ul>
+    </section>
+
+    <section id="education" class="card">
+      <h2>Education</h2>
+      <p><strong>Francis Xavier Engineering College</strong> — B.Tech in Artificial Intelligence & Data Science (2022 - 2026) • CGPA: 7.9</p>
+      <p><strong>Rose Mary Matric Higher Secondary School</strong> — HSC: 82% (2019-2020), SSLC: 64% (2021-2022)</p>
+    </section>
+
+    <section id="certifications" class="card">
+      <h2>Certifications</h2>
+      <ul>
+        <li>Oracle Java Foundations — LinkedIn Learning</li>
+        <li>Introduction to Deep Learning</li>
+        <li>TCS iON NQT Cognitive — Score: 71.37%</li>
+        <li>NPTEL — Introduction to Industry 4.0</li>
+        <li>The Joy of Computing using Python</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <div class="contact-links">
+        <a href="mailto:jgmidapauline@gmail.com">Gmail</a>
+        <a href="https://www.linkedin.com/in/ida-pauline-211003259" target="_blank">LinkedIn</a>
+        <a href="https://github.com/Idapauline/E-project" target="_blank">GitHub</a>
+        <a href="tel:+917418557897">Phone</a>
+      </div>
+    </section>
+
+    <footer>
+      
+    </footer>
+  </main>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
